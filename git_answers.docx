@@ -1,0 +1,43 @@
+Answer 1: git version 2.43.0
+Answer 2: user.email=251021001535@stphenikaa-uni.edu.vn
+user.name=phan minh khai
+Answer 3: NAME
+       git-add - Add file contents to the index
+
+SYNOPSIS
+       git add [--verbose | -v] [--dry-run | -n] [--force | -f] [--interactive | -i] [--patch | -p]
+                 [--edit | -e] [--[no-]all | --[no-]ignore-removal | [--update | -u]] [--sparse]
+                 [--intent-to-add | -N] [--refresh] [--ignore-errors] [--ignore-missing] [--renormalize]
+                 [--chmod=(+|-)x] [--pathspec-from-file=<file> [--pathspec-file-nul]]
+                 [--] [<pathspec>...]
+Answer 4: On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        README.md
+        docx
+        git_answer.docx
+        git_answers
+        git_answers.docx
+
+nothing added to commit but untracked files present (use "git add" to track)
+Answer 5: On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+        new file:   README.md
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+        docx
+        git_answer.docx
+        git_answers
+        git_answers.docx
+Answer 6:git: mommit is not a git command. See git --help.
+
+The most similar command is
+        commit
